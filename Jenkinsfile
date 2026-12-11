@@ -39,6 +39,14 @@ pipeline {
             }
         }
 
+         stage('Terraform Format') {
+            steps {
+                dir('security-group-only') {
+                    bat 'terraform fmt'
+                }
+            }
+        }
+
         stage('Terraform Validate') {
             steps {
                 dir('security-group-only') {
