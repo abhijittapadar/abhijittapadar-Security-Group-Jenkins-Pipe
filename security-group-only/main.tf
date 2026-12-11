@@ -4,7 +4,7 @@ data "aws_vpc" "default" {
 
 resource "aws_security_group" "jenkins_sg" {
 
-  name        = "Jenkins-Terraform-SG1"
+  name        = "Jenkins-Terraform-SG2"
   description = "Security Group created using Jenkins and Terraform"
 
   vpc_id = data.aws_vpc.default.id
